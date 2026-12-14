@@ -1,5 +1,5 @@
 # Every target runs in containers; only Docker is needed on the host.
-GO_IMAGE := golang:1.27.4-bookworm
+GO_IMAGE := golang:1.27.5-bookworm
 NODE_IMAGE := node:22.23.5-bookworm-slim
 # Module and build caches live in the git-ignored .cache/ so runs stay fast
 # and the container can write them as the calling user.

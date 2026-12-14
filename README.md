@@ -95,3 +95,7 @@ Cases that need the database or the process are covered by this repo's own tests
 ## License
 
 [MIT](./LICENSE), Vishal Kumar.
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
